@@ -2,7 +2,7 @@
   "name": "tidyexc",
   "package": "tidyexc",
   "version": "1.0.0",
-  "title": "مكتبة tidyexc — مكتبة tidyexc للغة APL للغة APL",
+  "title": "مكتبة tidyexc للغة APL",
   "description": "مكتبة tidyexc للغة APL. كلمات عربية للغة APL تلف حزمة tidyexc.",
   "entry": "tidyexc_funcs.py",
   "license": "PSF-2.0",
